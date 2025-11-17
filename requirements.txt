@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+httpx
+torch
+transformers
+pydantic
+sqlmodel
+python-multipart
+jinja2
